@@ -46,11 +46,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795791928,
-        "narHash": "sha256-KwNY9dGcjEG6p27E4/BDyjHjO2ERm40C5k9qeCvkVdM=",
+        "lastModified": 1795813826,
+        "narHash": "sha256-TTP+tdAO9bCXMK1dYgWaxG5lDlVKTkN0AMw+r1ytrAg=",
         "owner": "ilysenko",
         "repo": "codex-desktop-linux",
-        "rev": "91d752ea5b71191b8e80e910c94fb23138d0128e",
+        "rev": "0db51f07cc2d09adbdc3724f7c2b103c1cfc2dfe",
         "type": "github"
       },
       "original": {
@@ -122,11 +122,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795748630,
-        "narHash": "sha256-J1iQ1QMnkFwZFXnlPt2t3Qx7TsGjw08/0L3QMqNt+Wg=",
+        "lastModified": 1795827905,
+        "narHash": "sha256-Udjs2j0EkvK+qGXKHRIQwXWRgzNBIl4oXSUktuOzbmQ=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "54f903fdaaf5d5720ed36706fe75332af69eb793",
+        "rev": "5f5abf5eb8de62d954232f3797b5bf4505656b91",
         "type": "github"
       },
       "original": {
@@ -176,11 +176,11 @@
     "homebrew-cask": {
       "flake": false,
       "locked": {
-        "lastModified": 1795805986,
-        "narHash": "sha256-RGv2vu0IdahSzTNQs1WqaHZiFTr1O1I1wzy5m8Bm7IE=",
+        "lastModified": 1795887876,
+        "narHash": "sha256-T2EJKj+Jqp+VCn6KWnWgQTSeeV2z84m9dH+vomijNGE=",
         "owner": "homebrew",
         "repo": "homebrew-cask",
-        "rev": "c2905b1b656ee1063418d1211fad10d561453d2b",
+        "rev": "d47de7ea51cb03adaa78ab8af4ef876254af9542",
         "type": "github"
       },
       "original": {
@@ -192,11 +192,11 @@
     "homebrew-core": {
       "flake": false,
       "locked": {
-        "lastModified": 1795807009,
-        "narHash": "sha256-AVpMxTpiz2sKNrpelyNAhbd715lT4ub2xnKkY8432Lg=",
+        "lastModified": 1795888152,
+        "narHash": "sha256-YXIoV8cf9ZoKmkNfHDs4VjYKbTI02Ka0qXIuJe2TNEM=",
         "owner": "homebrew",
         "repo": "homebrew-core",
-        "rev": "cf75886c75832b7b98f33286388c37f08b122053",
+        "rev": "e1f90b3bf981eb44d7d3d797533639776be630c5",
         "type": "github"
       },
       "original": {
@@ -292,11 +292,11 @@
     },
     "nixpkgs-unstable": {
       "locked": {
-        "lastModified": 1795371335,
-        "narHash": "sha256-oa2P5WZer1A4wuhatl92JyHHEjrrOdIyuvTuI5LUi9Q=",
+        "lastModified": 1795440876,
+        "narHash": "sha256-GW51Kwk3zVCD7/XRciUxdV0DIG+1RueWLbfdng2Y5Ss=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "619c39f6eac5d1ed6b8f073a9414baf7034b2356",
+        "rev": "332be32d7d0c4a8958a51915e145e99171b16107",
         "type": "github"
       },
       "original": {
@@ -308,11 +308,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1795370043,
-        "narHash": "sha256-RThZ6/XvhVczW74iClJaGo9+fXjvfm5mvvzTy6hrcYU=",
-        "rev": "0dc498bfe49baeb18b0f9891e800b53bb2603193",
+        "lastModified": 1795502373,
+        "narHash": "sha256-stBUKoAxSkkZETHvCOkApoJxXsZjwLcCYJE2qmdh74s=",
+        "rev": "5b31ff946309736077f0c4ee23bb85d0a0a1c181",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/26.05/nixos-26.05.15079.0dc498bfe49b/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/26.05/nixos-26.05.15197.5b31ff946309/nixexprs.tar.zst"
       },
       "original": {
         "id": "nixpkgs",
@@ -339,11 +339,11 @@
     "radar": {
       "flake": false,
       "locked": {
-        "lastModified": 1795652895,
-        "narHash": "sha256-CsaX6cwSVCmv95zRwjWBL/CLfue8dx+Gl72Cd9JKynk=",
+        "lastModified": 1795823230,
+        "narHash": "sha256-3T6bQ6s/TtjfoTTNRrn2SbEaRorI1wfd6dSz9eEcsLE=",
         "owner": "skyhook-io",
         "repo": "homebrew-tap",
-        "rev": "5187ac3f44dcaa0a8a46ddeb657a09a11c9e243b",
+        "rev": "26d7ff743784b591c7826a3beef966f8d509c128",
         "type": "github"
       },
       "original": {
@@ -412,11 +412,11 @@
         "nixpkgs": "nixpkgs_3"
       },
       "locked": {
-        "lastModified": 1795802018,
-        "narHash": "sha256-VOYmjnE6Ky9MbAZqJ5LGwnpO1vhRJU5x2iPpwpWvKbY=",
+        "lastModified": 1795828330,
+        "narHash": "sha256-MmyZZi9QR+5lxOsTdveDNNaf6OaIid0KbKyk3uB43eg=",
         "owner": "0xc000022070",
         "repo": "zen-browser-flake",
-        "rev": "1b4434a8a6751b8a7eb4dd695ee5f645870acf99",
+        "rev": "13e1ec4db3211a48e86665318d6e7732431d6093",
         "type": "github"
       },
       "original": {
