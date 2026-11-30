@@ -15,6 +15,7 @@
     ../features/plasma.nix
     ../features/fonts.nix
     ../features/remote-builders.nix
+    ../features/secure-boot.nix
   ];
 
   # Keep nixi's key mappings, using the Framework internal keyboard.
@@ -84,13 +85,12 @@
     binfmt = true;
   };
 
-  boot.loader = {
-    systemd-boot = {
-      enable = true;
-      consoleMode = "auto";
-    };
-    efi.canTouchEfiVariables = true;
-  };
+  # Bootloader comes from features/secure-boot.nix.
+  # Unlock cryptroot from the TPM once enrolled; the passphrase still works.
+  boot.initrd.luks.devices."cryptroot".crypttabExtraOpts = [
+    "tpm2-device=auto"
+    "tpm2-measure-pcr=yes"
+  ];
   boot.kernelPackages = pkgs.linuxPackages_latest;
 
   networking.hostName = "framenix";

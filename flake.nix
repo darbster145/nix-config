@@ -139,16 +139,6 @@
           ];
         };
 
-        hl0 = nixpkgs.lib.nixosSystem {
-          specialArgs = {
-            inherit inputs outputs;
-          };
-          system = "x86_64-linux";
-          modules = [
-            ./hosts/nixos/hl0/configuration.nix
-          ];
-        };
-
         onix = nixpkgs.lib.nixosSystem {
           specialArgs = {
             inherit inputs outputs;
