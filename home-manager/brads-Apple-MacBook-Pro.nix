@@ -12,6 +12,7 @@
     #./features/development/zed-editor.nix
     ./features/development/version-control.nix
     ./features/development/colima.nix
+    ./features/development/ssh.nix
   ];
 
   home.packages = with pkgs; [
