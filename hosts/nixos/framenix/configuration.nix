@@ -86,6 +86,7 @@
   };
 
   # Bootloader comes from features/secure-boot.nix.
+  boot.loader.limine.secureBoot.enable = true;
   # Unlock cryptroot from the TPM once enrolled; the passphrase still works.
   boot.initrd.luks.devices."cryptroot".crypttabExtraOpts = [
     "tpm2-device=auto"
