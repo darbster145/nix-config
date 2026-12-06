@@ -98,6 +98,10 @@ stdenvNoCC.mkDerivation {
         runHook postInstall
       '';
 
+  preFixup = lib.optionalString stdenvNoCC.hostPlatform.isLinux ''
+    gappsWrapperArgs+=(--set-default WEBKIT_DMABUF_RENDERER_FORCE_SHM 0)
+  '';
+
   passthru.updateScript = ./update.sh;
 
   meta = {

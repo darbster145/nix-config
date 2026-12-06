@@ -4,9 +4,6 @@
     enable = true;
     keyboards = {
       internalKeyboard = {
-        devices = [
-          "/dev/input/by-path/platform-39b10c000.spi-cs-0-event-kbd"
-        ];
         extraDefCfg = "process-unmapped-keys yes";
         config = ''
           (defsrc

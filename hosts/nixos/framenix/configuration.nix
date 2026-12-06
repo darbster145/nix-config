@@ -137,6 +137,7 @@
     dnsutils
     wireguard-tools
     cargo
+    ffmpeg
   ];
 
   # The swapfile is encrypted by the underlying LUKS container.

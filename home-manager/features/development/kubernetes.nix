@@ -5,7 +5,7 @@
 
   home.packages = with pkgs; [
     kubectl
-    radar-bin
+    radar
     radar-desktop-bin
     kubernetes-helm
     helmfile
@@ -22,6 +22,7 @@
       h = "helm";
       hf = "helmfile";
       t = "talosctl";
+      radar = "kubectl-radar";
     };
   };
 }
