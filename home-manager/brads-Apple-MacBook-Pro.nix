@@ -32,6 +32,7 @@
     #])
     graphite-cli
     gam
+    gyb
     nodejs-slim_26
     nixos-rebuild
   ];
