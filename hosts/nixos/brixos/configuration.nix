@@ -176,8 +176,6 @@
     ignoreShellProgramCheck = true;
   };
 
-  services.teamviewer.enable = true;
-
   programs.zsh.enable = true;
 
   # User applications live in home-manager/brixos.nix.

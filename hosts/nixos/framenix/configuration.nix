@@ -42,7 +42,6 @@
     "/share/polkit-1"
   ];
 
-  services.teamviewer.enable = true;
   hardware.graphics = {
     enable = true;
     enable32Bit = true;
