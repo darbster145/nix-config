@@ -5,7 +5,7 @@
     };
 
     nixpkgs = {
-      url = "nixpkgs/nixos-26.05";
+      url = "nixpkgs/nixos-26.11";
     };
 
     nixos-hardware = {
