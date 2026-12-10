@@ -14,19 +14,19 @@
   libsoup_3,
 }:
 let
-  version = "1.21.4";
+  version = "1.23.1";
   sources = {
     x86_64-linux = {
       asset = "linux_amd64.deb";
-      hash = "sha256-mn+WwYv/nvLQmYFxIbj0my3e2aT4KvoaXhZdM2VgKUQ=";
+      hash = "sha256-HFsKNM3kMvHCz1vRccQ9PCS98nFSYBmN4OT/k3LpTO0=";
     };
     x86_64-darwin = {
       asset = "darwin_universal.zip";
-      hash = "sha256-AIodZctKiPOv7HukNNrRCZlRFFIsiePGyG9Jbv+qqxE=";
+      hash = "sha256-KNCNeNYvKs1AHlVdej2oHQLXXv3q6CvGQHmUK+4bN/c=";
     };
     aarch64-darwin = {
       asset = "darwin_universal.zip";
-      hash = "sha256-AIodZctKiPOv7HukNNrRCZlRFFIsiePGyG9Jbv+qqxE=";
+      hash = "sha256-KNCNeNYvKs1AHlVdej2oHQLXXv3q6CvGQHmUK+4bN/c=";
     };
   };
   source =
