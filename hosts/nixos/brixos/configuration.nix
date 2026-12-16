@@ -28,10 +28,9 @@
     #"acpi_backlight=video"
     #"acpi_backlight=vendor"
     "acpi_backlight=native"
-    "amdgpu.dcfeaturemask=0x402"
   ];
 
-  boot.kernelPackages = pkgs.linuxPackages_latest;
+  boot.kernelPackages = pkgs.linuxPackages_testing;
 
   boot.kernelModules = [
     "iscsi_tcp"
