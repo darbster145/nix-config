@@ -45,18 +45,7 @@
     };
   };
 
-  # Enable passwordless sudo.
-  security.sudo.extraRules = [
-    {
-      users = [ "darbster" ];
-      commands = [
-        {
-          command = "ALL";
-          options = [ "NOPASSWD" ];
-        }
-      ];
-    }
-  ];
+  security.sudo.wheelNeedsPassword = true;
 
   environment.systemPackages = with pkgs; [
     curl
