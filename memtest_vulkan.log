@@ -1,0 +1,14 @@
+Tester console logging started at 2026-12-24T03:36:28.461200Z
+
+1: Bus=0x03:00 DevId=0x744C   24GB AMD Radeon RX 7900 XTX (RADV NAVI31)
+2: Bus=0x00:00 DevId=0x0000   31GB llvmpipe (LLVM 21.1.8, 256 bits)
+Tester worker logging started at 2026-12-24T03:36:38.924454Z
+Standard 5-minute test of 1: Bus=0x03:00 DevId=0x744C   24GB AMD Radeon RX 7900 XTX (RADV NAVI31)
+      1 iteration. Passed  0.0316 seconds  written:   11.2GB 850.1GB/sec        checked:   15.0GB 818.7GB/sec
+     33 iteration. Passed  1.0031 seconds  written:  360.0GB 835.1GB/sec        checked:  480.0GB 839.2GB/sec
+    193 iteration. Passed  5.0135 seconds  written: 1800.0GB 836.2GB/sec        checked: 2400.0GB 838.9GB/sec
+   1150 iteration. Passed 30.0122 seconds  written:10766.2GB 835.5GB/sec        checked:14355.0GB 838.2GB/sec
+   2106 iteration. Passed 30.0099 seconds  written:10755.0GB 835.0GB/sec        checked:14340.0GB 837.1GB/sec
+   3062 iteration. Passed 30.0163 seconds  written:10755.0GB 834.8GB/sec        checked:14340.0GB 837.0GB/sec
+   4018 iteration. Passed 30.0206 seconds  written:10755.0GB 834.9GB/sec        checked:14340.0GB 836.7GB/sec
+   4974 iteration. Passed 30.0115 seconds  written:10755.0GB 834.5GB/sec        checked:14340.0GB 837.5GB/sec
