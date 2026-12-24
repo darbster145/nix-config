@@ -12,6 +12,7 @@
       ExecStartPre = "${pkgs.openiscsi}/bin/iscsiadm -m discovery -t sendtargets -p 10.0.0.3";
       ExecStart = "${pkgs.openiscsi}/bin/iscsiadm -m node -T iqn.2005-10.org.freenas.ctl:games -p 10.0.0.3 --login";
       ExecStop = "${pkgs.openiscsi}/bin/iscsiadm -m node -T iqn.2005-10.org.freenas.ctl:games -p 10.0.0.3 --logout";
+      SuccessExitStatus = 15; # ISCSI_ERR_SESS_EXISTS: already logged in
       Restart = "on-failure";
       RemainAfterExit = true;
     };
@@ -29,6 +30,7 @@
       ExecStartPre = "${pkgs.openiscsi}/bin/iscsiadm -m discovery -t sendtargets -p 10.0.0.3";
       ExecStart = "${pkgs.openiscsi}/bin/iscsiadm -m node -T iqn.2005-10.org.freenas.ctl:games-fast -p 10.0.0.3 --login";
       ExecStop = "${pkgs.openiscsi}/bin/iscsiadm -m node -T iqn.2005-10.org.freenas.ctl:games-fast -p 10.0.0.3 --logout";
+      SuccessExitStatus = 15; # ISCSI_ERR_SESS_EXISTS: already logged in
       Restart = "on-failure";
       RemainAfterExit = true;
     };
@@ -41,6 +43,7 @@
     options = [
       "_netdev"
       "nofail"
+      "x-systemd.requires=iscsi-login-games.service"
       "windows_names"
       #"noacsrules"
       "uid=1000"
@@ -54,6 +57,7 @@
     options = [
       "_netdev"
       "nofail"
+      "x-systemd.requires=iscsi-login-games-fast.service"
       "noatime"
     ];
   };
