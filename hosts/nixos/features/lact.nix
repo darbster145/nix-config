@@ -26,12 +26,10 @@
         # Power limit: card maximum (stock 327 W). Perf/W was flat from 300-402 W,
         # so a lower cap only trades performance for temperature.
         power_cap = 402.0;
-        # Undervolt: at 3200 MHz, -175 passed and -200 gave compute errors
-        # (-250 hung the GPU). -150 leaves margin for games.
+        # Undervolt: -200 passed, -250 crashed (GPU reset). -150 leaves margin for games.
         voltage_offset = -150;
-        # Max core clock in MHz (stock 2880). Heavy loads hit the power limit first;
-        # this only lets lighter loads boost higher (~3100 MHz observed).
-        max_core_clock = 3200;
+        # Max core clock in MHz (stock 2880). Heavy loads hit the power limit first.
+        max_core_clock = 2950;
         # VRAM clock in MHz (stock 1250). Bandwidth peaked at 1325; 1350 regressed (error correction).
         max_memory_clock = 1325;
       };
