@@ -8,6 +8,7 @@
       "qwen3.8:27b" # default: chat, coding, writing
       "gpt-oss:20b" # fast, tool use
       "gemma4:31b" # images, reasoning
+      "gemma4:26b" # MoE: images, reasoning, faster than 31b
       "deepseek-ocr:3b" # OCR
       "qwen3.5:4b" # Open WebUI task model
       "nomic-embed-text" # Open WebUI RAG embeddings
