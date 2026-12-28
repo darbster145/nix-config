@@ -30,7 +30,7 @@
     "acpi_backlight=native"
   ];
 
-  boot.kernelPackages = pkgs.linuxPackages_testing;
+  boot.kernelPackages = pkgs.linuxPackages_latest;
 
   boot.kernelModules = [
     "iscsi_tcp"

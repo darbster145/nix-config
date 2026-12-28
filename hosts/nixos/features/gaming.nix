@@ -20,7 +20,7 @@ let
     })" > /dev/null 2>&1 || true
 
     ${pkgs.libnotify}/bin/notify-send -a GameMode -i input-gaming \
-      "GameMode $1" "Hyprland effects $([ "$1" = on ] && echo paused || echo restored)$(cat ${x3dMode} 2>/dev/null | sed 's/^/, X3D: /')"
+      "GameMode $1" "Hyprland effects $([ "$1" = on ] && echo paused || echo restored)$(cat ${x3dMode} 2>/dev/null | ${pkgs.gnused}/bin/sed 's/^/, X3D: /')"
   '';
 in
 {

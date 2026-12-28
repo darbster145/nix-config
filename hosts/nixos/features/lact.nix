@@ -26,10 +26,11 @@
         # Power limit: card maximum (stock 327 W). Perf/W was flat from 300-402 W,
         # so a lower cap only trades performance for temperature.
         power_cap = 402.0;
-        # Undervolt: -200 passed, -250 crashed (GPU reset). -150 leaves margin for games.
-        voltage_offset = -150;
+        # Undervolt: -200 passed stress tests, -250 crashed (GPU reset).
+        # -150 + 2950 MHz still hung in Stalker 2 (UE5) on 2026-12-24; backed off.
+        voltage_offset = -75;
         # Max core clock in MHz (stock 2880). Heavy loads hit the power limit first.
-        max_core_clock = 2950;
+        max_core_clock = 2880;
         # VRAM clock in MHz (stock 1250). Bandwidth peaked at 1325; 1350 regressed (error correction).
         max_memory_clock = 1325;
       };
