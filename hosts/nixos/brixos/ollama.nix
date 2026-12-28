@@ -4,12 +4,12 @@
   services.ollama = {
     enable = true;
     package = pkgs.ollama-rocm;
+    # The main model is Qwen4-35B-A3B in Strata (strata.nix). While Strata is loaded it
+    # leaves ~5 GB of VRAM, enough for the two small helpers below; the larger models
+    # here are fallbacks for when Strata is unloaded.
     loadModels = [
-      "qwen3.8:27b" # default: chat, coding, writing
-      "gpt-oss:20b" # fast, tool use
-      "gemma4:31b" # images, reasoning
-      "gemma4:26b" # MoE: images, reasoning, faster than 31b
-      "deepseek-ocr:3b" # OCR
+      "qwen3.8:27b" # fallback: chat, coding, writing
+      "gpt-oss:20b" # fallback: fast, tool use
       "qwen3.5:4b" # Open WebUI task model
       "nomic-embed-text" # Open WebUI RAG embeddings
     ];

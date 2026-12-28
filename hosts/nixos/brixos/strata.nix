@@ -20,8 +20,10 @@
       # "auto" never downloads a drafter; MTP is what makes it fast.
       DRAFTING = "mtp";
       TUNE = "skip";
-      # Leave VRAM free for Ollama's small models (system model + embeddings).
-      STRATA_SET = "vram-reserve-mib=5120";
+      # vram-reserve-mib: leave VRAM free for Ollama's small models (system model + embeddings).
+      # idle-unload: free the GPU and RAM after 15 min without requests (gaming); the next
+      # request loads the model again.
+      STRATA_SET = "vram-reserve-mib=5120 idle-unload=900";
     };
     extraOptions = [
       "--device=/dev/kfd"
