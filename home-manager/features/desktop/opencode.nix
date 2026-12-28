@@ -23,7 +23,6 @@
       plugins = [
         "opencode-claude-auth@latest"
         "@rama_nigg/open-cursor"
-        "opencode-antigravity-auth@2.1.2"
       ];
 
       mcp.servers = {
