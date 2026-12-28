@@ -15,7 +15,8 @@
     environment = {
       FAMILY = "qwen4-35b-a3b";
       MODEL = "balanced";
-      CONTEXT = "64k";
+      # MCP tool definitions are large (Notion's alone are ~60k tokens); 64k overflowed.
+      CONTEXT = "128k";
       VISION = "on";
       # "auto" never downloads a drafter; MTP is what makes it fast.
       DRAFTING = "mtp";
