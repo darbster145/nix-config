@@ -16,6 +16,7 @@
     ../features/hyprland.nix
     ../features/plasma.nix
     ./ollama.nix
+    ./strata.nix
     ./remote-builder-server.nix
   ];
 
