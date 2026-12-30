@@ -9,10 +9,9 @@
     settings = {
       port = 48989;
       sunshine_name = "brixos-polaris";
-      encoder = "vaapi";
-      headless_mode = "enabled";
-      linux_use_cage_compositor = "enabled";
-      linux_prefer_gpu_native_capture = "disabled";
+      # Encoder left on auto so Polaris can promote Vulkan Video on AMD and keep
+      # private-compositor frames GPU-resident (VA-API always copies through RAM).
+      linux_stream_mode = "windowed_stream";
       adaptive_bitrate_enabled = "enabled";
       hdr_mode = 0;
       color_range = 1;
