@@ -343,11 +343,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1790439854,
-        "narHash": "sha256-H9V9NThk23J55j/kubETXBSUSLUpuPKJQN+yp0fre1g=",
+        "lastModified": 1798659177,
+        "narHash": "sha256-V7j5xoQtI6OPhaA6pCj9f5NUK6mrS8s+3y9PbyaJzcI=",
         "owner": "darbster145",
         "repo": "polaris-streamer-flake",
-        "rev": "fec637033c86129beb92ded2f73fda5e08d23417",
+        "rev": "b330b77fc3dbea07fc85dcb1aae1d071f36d110d",
         "type": "github"
       },
       "original": {
