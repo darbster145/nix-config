@@ -55,6 +55,12 @@
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
 
+    # Upstream Polaris, used only for its package; the module comes from polaris-streamer.
+    polaris = {
+      url = "git+https://github.com/papi-ux/polaris?ref=refs/tags/v1.5.0.1&submodules=1";
+      inputs.nixpkgs.follows = "nixpkgs-unstable";
+    };
+
     # Optional: Homebrew taps for crapple
     homebrew-core = {
       url = "github:homebrew/homebrew-core";

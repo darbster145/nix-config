@@ -336,6 +336,29 @@
         "type": "github"
       }
     },
+    "polaris": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs-unstable"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796650036,
+        "narHash": "sha256-Pwaqy6PN9PhqSJrum1bz47oWiI4jgNehOoHSio3Uz5U=",
+        "ref": "refs/tags/v1.5.0.1",
+        "rev": "3b1d49948ac62f84d977e5613c17914990f23d31",
+        "revCount": 2916,
+        "submodules": true,
+        "type": "git",
+        "url": "https://github.com/papi-ux/polaris"
+      },
+      "original": {
+        "ref": "refs/tags/v1.5.0.1",
+        "submodules": true,
+        "type": "git",
+        "url": "https://github.com/papi-ux/polaris"
+      }
+    },
     "polaris-streamer": {
       "inputs": {
         "nixpkgs": [
@@ -386,6 +409,7 @@
         "nixos-hardware": "nixos-hardware",
         "nixpkgs": "nixpkgs_2",
         "nixpkgs-unstable": "nixpkgs-unstable",
+        "polaris": "polaris",
         "polaris-streamer": "polaris-streamer",
         "radar": "radar",
         "sops-nix": "sops-nix",
