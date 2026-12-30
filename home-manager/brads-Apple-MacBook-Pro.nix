@@ -31,7 +31,7 @@
     #  google-cloud-sdk.components.gke-gcloud-auth-plugin
     #])
     graphite-cli
-    gam
+    stable.gam
     gyb
     nodejs-slim_26
     nixos-rebuild

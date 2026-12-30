@@ -15,6 +15,7 @@ in
 
   services.colima = {
     enable = true;
+    package = pkgs.stable.colima;
     profiles.default = {
       isActive = true;
       isService = true;
