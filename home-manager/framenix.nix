@@ -76,5 +76,6 @@
     android-tools
     widevine-cdm
     nix-prefetch
+    moonlight-qt
   ];
 }

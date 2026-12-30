@@ -336,6 +336,26 @@
         "type": "github"
       }
     },
+    "polaris-streamer": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs-unstable"
+        ]
+      },
+      "locked": {
+        "lastModified": 1790439854,
+        "narHash": "sha256-H9V9NThk23J55j/kubETXBSUSLUpuPKJQN+yp0fre1g=",
+        "owner": "darbster145",
+        "repo": "polaris-streamer-flake",
+        "rev": "fec637033c86129beb92ded2f73fda5e08d23417",
+        "type": "github"
+      },
+      "original": {
+        "owner": "darbster145",
+        "repo": "polaris-streamer-flake",
+        "type": "github"
+      }
+    },
     "radar": {
       "flake": false,
       "locked": {
@@ -366,6 +386,7 @@
         "nixos-hardware": "nixos-hardware",
         "nixpkgs": "nixpkgs_2",
         "nixpkgs-unstable": "nixpkgs-unstable",
+        "polaris-streamer": "polaris-streamer",
         "radar": "radar",
         "sops-nix": "sops-nix",
         "zen-browser": "zen-browser"

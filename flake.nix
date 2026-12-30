@@ -50,6 +50,11 @@
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
 
+    polaris-streamer = {
+      url = "github:darbster145/polaris-streamer-flake";
+      inputs.nixpkgs.follows = "nixpkgs-unstable";
+    };
+
     # Optional: Homebrew taps for crapple
     homebrew-core = {
       url = "github:homebrew/homebrew-core";
@@ -136,6 +141,8 @@
           specialArgs = { inherit inputs outputs; };
           modules = [
             ./hosts/nixos/brixos/configuration.nix
+            inputs.polaris-streamer.nixosModules.default
+            ./hosts/nixos/brixos/polaris-stream.nix
           ];
         };
 
