@@ -22,7 +22,7 @@
     openFirewall = false;
 
     settings = {
-      port = 48989;
+      port = 47989;
       sunshine_name = "brixos-polaris";
       # Encoder left on auto so Polaris can promote Vulkan Video on AMD and keep
       # private-compositor frames GPU-resident (VA-API always copies through RAM).
@@ -36,7 +36,7 @@
 
   # Only expose streaming ports over Tailscale.
   networking.firewall.interfaces.tailscale0 = {
-    allowedTCPPorts = [ 48984 48989 48990 49010 ];
-    allowedUDPPorts = [ 48998 48999 49000 49010 ];
+    allowedTCPPorts = [ 47984 47989 47990 48010 ];
+    allowedUDPPorts = [ 47998 47999 48000 48010 ];
   };
 }
